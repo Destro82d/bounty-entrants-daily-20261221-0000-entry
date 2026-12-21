@@ -7,7 +7,8 @@
 Entry for the make.fun entrants house, 21 December 2026 edition.
 The sponsored bounty named in `BOUNTY.json` — "The Lie You Told Your
 Boss: One Line" — is the entry itself; the house counts the distinct
-people who entered it.
+people who entered it. Only that one comp is named: it opened inside
+this house's window, and older comps would not count.
 
 ## Run it
 
